@@ -1,4 +1,4 @@
-# Hi, I'm Jerry
+# Hi, I'm Jierie Ezequiel Jacla
 
 ## Skill Set
 
